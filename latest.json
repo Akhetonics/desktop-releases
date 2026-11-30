@@ -1,19 +1,19 @@
 {
-  "version": "0.24.0",
-  "releaseUrl": "https://github.com/Akhetonics/akhetonics-desktop/releases/tag/v0.24.0",
-  "publishedAt": "2026-11-27T12:25:05Z",
+  "version": "0.24.1",
+  "releaseUrl": "https://github.com/Akhetonics/akhetonics-desktop/releases/tag/v0.24.1",
+  "publishedAt": "2026-11-30T07:23:56Z",
   "assets": {
-    "AkhetonicsDesktop-0.24.0-linux-arm64.tar.gz": {
-      "sha256": "e5ae7e994d0217efd3a719ef6b129bff31459ae5c2d312f78554764d5417acb1",
-      "size": 56690925
+    "AkhetonicsDesktop-0.24.1-linux-arm64.tar.gz": {
+      "sha256": "ec0e30ea502cdb01850c4794fa4cd4ef0d61c58aba8b98349de64d90abae20c2",
+      "size": 34584129
     },
-    "AkhetonicsDesktop-0.24.0-linux-x64.tar.gz": {
-      "sha256": "b51829ba41776430c89b2aabed1634d894ef21956b04cf3e7b456ba13c00c1b8",
-      "size": 59794109
+    "AkhetonicsDesktop-0.24.1-linux-x64.tar.gz": {
+      "sha256": "3ab5bdb024ee4464194c13a984adfce037df374d4dc0ead297fbc6c9f674dfca",
+      "size": 36232801
     },
-    "AkhetonicsDesktop-Setup-v0.24.0.exe": {
-      "sha256": "8eeb65d25262ad0b45c86852aea979c20c28edc5ec045e85e608af256725d8fa",
-      "size": 21104920
+    "AkhetonicsDesktop-Setup-v0.24.1.exe": {
+      "sha256": "628086167b74acdcaaa2c0512b14eab846dbb61e2d83528f3302ac29f27acd32",
+      "size": 21099800
     }
   }
 }
