@@ -1,24 +1,24 @@
 {
-  "version": "0.24.2-dev.831",
-  "releaseUrl": "https://github.com/Akhetonics/akhetonics-desktop/releases/tag/v0.24.2-dev.831",
-  "publishedAt": "2026-12-03T15:05:36Z",
-  "runNumber": 831,
+  "version": "0.24.2-dev.849",
+  "releaseUrl": "https://github.com/Akhetonics/akhetonics-desktop/releases/tag/v0.24.2-dev.849",
+  "publishedAt": "2026-12-07T09:55:03Z",
+  "runNumber": 849,
   "assets": {
-    "AkhetonicsDesktop-Setup-v0.24.2-dev.831.exe": {
-      "sha256": "75b3e3beafe8df4f470ad18fe8a29caf9f8f24588a36510c5362db72691ebb11",
-      "size": 21107480
+    "AkhetonicsDesktop-Setup-v0.24.2-dev.849.exe": {
+      "sha256": "d0697492aedb8d34d3f19a3590708057343fda50a0ed662842095076e92ba60f",
+      "size": 23260952
     },
-    "AkhetonicsDesktop-0.24.2-dev.831-win-x64.zip": {
-      "sha256": "a8c6e0437c2f7856eed294700ffbd1fca6ead9afeaa504dc0cf3a9b7be4ccb7b",
-      "size": 20710850
+    "AkhetonicsDesktop-0.24.2-dev.849-win-x64.zip": {
+      "sha256": "7b7a9d3598bd1623cc5d85f0eec5229f14b5672e3786f866068f349b1b969690",
+      "size": 22864963
     },
-    "AkhetonicsDesktop-0.24.2-dev.831-linux-x64.tar.gz": {
-      "sha256": "e894c84ee691c7c86ff4f6790c1d7b5006aee65aee2644f57071a66eefc6d06f",
-      "size": 36232168
+    "AkhetonicsDesktop-0.24.2-dev.849-linux-x64.tar.gz": {
+      "sha256": "fa71d2c99c161384d8c4af588f5910af24d3cf25e741645d19e5814b1522ec5a",
+      "size": 39368915
     },
-    "AkhetonicsDesktop-0.24.2-dev.831-linux-arm64.tar.gz": {
-      "sha256": "5da2d95876adc9e5bd6d0941e223e604927d12c380a98784bae1e794da626367",
-      "size": 34584693
+    "AkhetonicsDesktop-0.24.2-dev.849-linux-arm64.tar.gz": {
+      "sha256": "bd651623637975318d90f551ee6e5747b8f698f39c783181fd4e08161e9072de",
+      "size": 37712420
     }
   }
 }
